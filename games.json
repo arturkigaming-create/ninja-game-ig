@@ -4,7 +4,7 @@
     "title": "Moto X3M",
     "category": "Racing",
     "badge": "Hot",
-    "thumbnail": "",
+    "thumbnail": "https://terraegg.github.io/games-hub/thumbnails/Screenshot%202022-11-03%208.24.54%20AM.png",
     "iframe": "<iframe src=\"https://github.io\" title=\"Moto X3M\" allowfullscreen></iframe>"
   },
   {
@@ -14,5 +14,13 @@
     "badge": "Multiplayer",
     "thumbnail": "",
     "iframe": "<iframe src=\"https://smashkarts.io\" title=\"Smash Karts\" allow=\"fullscreen; autoplay; gamepad; pointer-lock\" allowfullscreen></iframe>"
+  },
+  {
+    "id": "stickman-hook",
+    "title": "Stickman Hook",
+    "category": "Arcade",
+    "badge": "New",
+    "thumbnail": "",
+    "iframe": "<iframe src=\"https://github.io\" title=\"Stickman Hook\" allowfullscreen></iframe>"
   }
 ]
