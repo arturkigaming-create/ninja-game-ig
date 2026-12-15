@@ -1,50 +1,19 @@
 [
   {
-    "id": "slope",
-    "title": "Slope",
-    "category": "Action",
+    "id": "moto-x3m",
+    "title": "Moto X3M",
+    "category": "Racing",
     "badge": "Hot",
     "thumbnail": "",
-    "iframe": "<iframe src=\"https://your-game-host.com/slope/index.html\" title=\"Slope\" allowfullscreen></iframe>"
+    "iframe": "<iframe src=\"https://gamedistribution.com\" title=\"Moto X3M\" allowfullscreen></iframe>"
   },
   {
-    "id": "2048",
-    "title": "2048",
-    "category": "Puzzle",
-    "badge": "Classic",
+    "id": "smash-karts",
+    "title": "Smash Karts",
+    "category": "Action",
+    "badge": "Multiplayer",
     "thumbnail": "",
-    "iframe": "<iframe src=\"https://your-game-host.com/2048/index.html\" title=\"2048\" allowfullscreen></iframe>"
-  },
-  {
-    "id": "drift-hunters",
-    "title": "Drift Hunters",
-    "category": "Racing",
-    "badge": "Popular",
-    "thumbnail": "",
-    "iframe": "<iframe src=\"https://your-game-host.com/drift-hunters/index.html\" title=\"Drift Hunters\" allowfullscreen></iframe>"
-  },
-  {
-    "id": "retro-bowl",
-    "title": "Retro Bowl",
-    "category": "Sports",
-    "badge": "",
-    "thumbnail": "",
-    "iframe": "<iframe src=\"https://your-game-host.com/retro-bowl/index.html\" title=\"Retro Bowl\" allowfullscreen></iframe>"
-  },
-  {
-    "id": "tetris",
-    "title": "Tetris",
-    "category": "Arcade",
-    "badge": "",
-    "thumbnail": "",
-    "iframe": "<iframe src=\"https://your-game-host.com/tetris/index.html\" title=\"Tetris\" allowfullscreen></iframe>"
-  },
-  {
-    "id": "tiny-fishing",
-    "title": "Tiny Fishing",
-    "category": "Arcade",
-    "badge": "New",
-    "thumbnail": "",
-    "iframe": "<iframe src=\"https://your-game-host.com/tiny-fishing/index.html\" title=\"Tiny Fishing\" allowfullscreen></iframe>"
+    "iframe": "<iframe src=\"https://smashkarts.io\" title=\"Smash Karts\" allow=\"fullscreen; autoplay; gamepad; pointer-lock\" allowfullscreen></iframe>"
   }
 ]
+
