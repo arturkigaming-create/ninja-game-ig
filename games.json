@@ -5,7 +5,7 @@
     "category": "Racing",
     "badge": "Hot",
     "thumbnail": "https://terraegg.github.io/games-hub/thumbnails/Screenshot%202022-11-03%208.24.54%20AM.png",
-    "iframe": "<iframe src=\"https://github.io\" title=\"Moto X3M\" allowfullscreen></iframe>"
+    "iframe": "<iframe src=\"https://moto3xmbike.github.io\" title=\"Moto X3M\" allowfullscreen></iframe>"
   },
   {
     "id": "smash-karts",
@@ -21,6 +21,6 @@
     "category": "Arcade",
     "badge": "New",
     "thumbnail": "",
-    "iframe": "<iframe src=\"https://github.io\" title=\"Stickman Hook\" allowfullscreen></iframe>"
+    "iframe": "<iframe src=\"https://stickmanhook2-online.github.io\" title=\"Stickman Hook\" allowfullscreen></iframe>"
   }
 ]
