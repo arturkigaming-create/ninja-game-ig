@@ -5,7 +5,7 @@
     "category": "Racing",
     "badge": "Hot",
     "thumbnail": "",
-    "iframe": "<iframe src=\"https://gamedistribution.com\" title=\"Moto X3M\" allowfullscreen></iframe>"
+    "iframe": "<iframe src=\"https://github.io\" title=\"Moto X3M\" allowfullscreen></iframe>"
   },
   {
     "id": "smash-karts",
@@ -16,4 +16,3 @@
     "iframe": "<iframe src=\"https://smashkarts.io\" title=\"Smash Karts\" allow=\"fullscreen; autoplay; gamepad; pointer-lock\" allowfullscreen></iframe>"
   }
 ]
-
