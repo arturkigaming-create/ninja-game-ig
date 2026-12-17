@@ -4,8 +4,8 @@
     "title": "Moto X3M",
     "category": "Racing",
     "badge": "Hot",
-    "thumbnail": "https://https://terraegg.github.io/games-hub/thumbnails/Screenshot%202022-11-03%208.24.54%20AM.png",
-    "iframe": "<iframe src=\"https://moto3xmbike.github.io\" title=\"Moto X3M\" allow=\"fullscreen; autoplay; gamepad\" allowfullscreen></iframe>"
+    "thumbnail": "https://terraegg.github.io/games-hub/thumbnails/Screenshot%202022-11-03%208.24.54%20AM.png",
+    "iframe": "<iframe src=\"https://moto3xmbike.github.io/\" title=\"Moto X3M\" allow=\"fullscreen; autoplay; gamepad\" allowfullscreen></iframe>"
   },
   {
     "id": "smash-karts",
@@ -21,14 +21,22 @@
     "category": "Idle",
     "badge": "Classic",
     "thumbnail": "https://ik.imagekit.io/terraegg/thumbnails/Cookie_Clicker.png",
-    "iframe": "<iframe src=\"https://github.iostoreg223.github.io/g5/class-448/\" title=\"Cookie Clicker\" allow=\"fullscreen; autoplay\" allowfullscreen></iframe>"
+    "iframe": "<iframe src=\"https://cookieclicker-online.github.io/\" title=\"Cookie Clicker\" allow=\"fullscreen; autoplay\" allowfullscreen></iframe>"
+  },
+  {
+    "id": "stickman-hook",
+    "title": "Stickman Hook",
+    "category": "Arcade",
+    "badge": "Popular",
+    "thumbnail": "https://terraegg.github.io/games-hub/thumbnails/stickmanhook.jpeg",
+    "iframe": "<iframe src=\"https://stickmanhook2-online.github.io/\" title=\"Stickman Hook\" allow=\"fullscreen; autoplay\" allowfullscreen></iframe>"
   },
   {
     "id": "eaglercraft",
     "title": "Eaglercraft",
     "category": "Sandbox",
-    "badge": "Popular",
+    "badge": "New",
     "thumbnail": "https://terraegg.github.io/gnport/thumbnails/req/eaglercraft.png",
-    "iframe": "<iframe src=\"https://terraegg.github.io/gnport/req/eaglercraftextras/\" title=\"Eaglercraft\" allow=\"fullscreen; autoplay; gamepad; pointer-lock\" allowfullscreen></iframe>"
+    "iframe": "<iframe src=\"https://eaglercraftfree.github.io/eaglercraft/\" title=\"Eaglercraft\" allow=\"fullscreen; autoplay; gamepad; pointer-lock\" allowfullscreen></iframe>"
   }
 ]
