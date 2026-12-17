@@ -4,39 +4,31 @@
     "title": "Moto X3M",
     "category": "Racing",
     "badge": "Hot",
-    "thumbnail": "https://terraegg.github.io/games-hub/thumbnails/Screenshot%202022-11-03%208.24.54%20AM.png",
-    "iframe": "<iframe src=\"https://moto3xmbike.github.io\" title=\"Moto X3M\" allowfullscreen></iframe>"
+    "thumbnail": "https://https://terraegg.github.io/games-hub/thumbnails/Screenshot%202022-11-03%208.24.54%20AM.png",
+    "iframe": "<iframe src=\"https://moto3xmbike.github.io\" title=\"Moto X3M\" allow=\"fullscreen; autoplay; gamepad\" allowfullscreen></iframe>"
   },
   {
     "id": "smash-karts",
     "title": "Smash Karts",
     "category": "Action",
     "badge": "Multiplayer",
-    "thumbnail": "",
+    "thumbnail": "https://raw.githubusercontent.com/storegg225588/swfdmp/refs/heads/main/thumbnails/Smash_Karts.jpg",
     "iframe": "<iframe src=\"https://smashkarts.io\" title=\"Smash Karts\" allow=\"fullscreen; autoplay; gamepad; pointer-lock\" allowfullscreen></iframe>"
   },
-  {
-    "id": "stickman-hook",
-    "title": "Stickman Hook",
-    "category": "Arcade",
-    "badge": "New",
-    "thumbnail": "",
-    "iframe": "<iframe src=\"https://stickmanhook2-online.github.io\" title=\"Stickman Hook\" allowfullscreen></iframe>"
-  {,
   {
     "id": "cookie-clicker",
     "title": "Cookie Clicker",
     "category": "Idle",
-    "badge": "new",
-    "thumbnail": "",
-    "iframe": "<iframe id=\"game-frame\" src=\"https://storeg223.github.io/g5/class-448/\" allow=\"autoplay; fullscreen; gamepad; focus-without-user-activation *\" allowfullscreen referrerpolicy=\"unsafe-url\"></iframe>"
-  {,
-  {  
-    "id": "eagler-craft",
-    "title": "EaglerCraft",
-    "category": "sandbox",
-    "badge": "new",
+    "badge": "Classic",
+    "thumbnail": "https://ik.imagekit.io/terraegg/thumbnails/Cookie_Clicker.png",
+    "iframe": "<iframe src=\"https://github.iostoreg223.github.io/g5/class-448/\" title=\"Cookie Clicker\" allow=\"fullscreen; autoplay\" allowfullscreen></iframe>"
+  },
+  {
+    "id": "eaglercraft",
+    "title": "Eaglercraft",
+    "category": "Sandbox",
+    "badge": "Popular",
     "thumbnail": "https://terraegg.github.io/gnport/thumbnails/req/eaglercraft.png",
-    "iframe": "<iframe src=\"https://terraegg.github.io/gnport/req/eaglercraftextras/\" title=\"Eaglercraft\" allow=\"fullscreen; autoplay; pointer-lock\" allowfullscreen></iframe>"
+    "iframe": "<iframe src=\"https://terraegg.github.io/gnport/req/eaglercraftextras/\" title=\"Eaglercraft\" allow=\"fullscreen; autoplay; gamepad; pointer-lock\" allowfullscreen></iframe>"
   }
 ]
